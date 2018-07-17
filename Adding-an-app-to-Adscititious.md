@@ -24,6 +24,7 @@
     * change the image url and color
     * change the app name
     * change the app rating
+* change app card link to app page created in the previous section
 
 Note: If the app does not fit in an existing category, please create a new category - copy the structure from other categories
 
