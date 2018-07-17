@@ -1,13 +1,13 @@
-### Initial Setup
+## Initial Setup
 * Create a GitHub account/login to GitHub
 * Download [GitHub Desktop](https://desktop.github.com/)
 
-### Creating your fork
+## Creating your fork
 * fork the master branch at [Adscititious master](https://github.com/jackbuehner/Adscititious)
 * clone your fork to your computer using GitHub Desktop
 
-### Adding app
-#### App page
+## Adding app
+### App page
 * duplicate the page `APP_onenote.html` and name it `APP_(name-of-app).html`
 * change the app image
     * locate the image file by opening the app's page on the [Online Microsoft Store](https://www.microsoft.com/en-us/store/b/home)
@@ -18,7 +18,19 @@
 * add the app description
 * add the app features list
 * add the what's new section
-#### App card/tile
+
+![](https://i.imgur.com/Rk8xyEs.png)\
+Pink: image link\
+Purple: image background color\
+Blue: app name\
+Light blue: publisher\
+Orange: description\
+Yellow: what's new\
+Brown: features
+
+NOTE: each `p` creates a new line
+
+### App card/tile
 * add a new app card
     * copy an existing app card
     * change the image url and color
@@ -26,9 +38,17 @@
     * change the app rating
 * change app card link to app page created in the previous section
 
+![](https://i.imgur.com/1BlFMxX.png)\
+Orange: app section html element\
+White: section name\
+Red: name of app page\
+Pink: image link\
+Purple: image background color\
+Yellow: app rating
+
 Note: If the app does not fit in an existing category, please create a new category - copy the structure from other categories
 
-### Merging changes with jackbuehner/Adscititious
+## Merging changes with jackbuehner/Adscititious
 * on the home page for your fork, click **New pull request**
 * select `jackbuehner/Adscititious` as `base fork` and set `base` to `master`
 * review your changes, and when ready, click **Create pull request**
